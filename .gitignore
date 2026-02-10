@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ignore generated baseline files
 baseline.txt
 temp_snapshot.txt
@@ -9,10 +10,25 @@ Reports/
 *.log
 
 # Ignore backup/temp files
+=======
+Baselines/
+Reports/
+
+temp_scan.txt
+temp_snapshot.txt
+
+*.log
+>>>>>>> a4a8728 (Initial release - Forensic File Tracker)
 *~
 *.swp
 *.tmp
 
+<<<<<<< HEAD
 # Ignore OS junk
 .DS_Store
 Thumbs.db
+=======
+.DS_Store
+Thumbs.db
+
+>>>>>>> a4a8728 (Initial release - Forensic File Tracker)
