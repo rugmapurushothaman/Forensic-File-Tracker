@@ -1,0 +1,18 @@
+# Ignore generated baseline files
+baseline.txt
+temp_snapshot.txt
+
+# Ignore reports output folder
+Reports/
+
+# Ignore log files
+*.log
+
+# Ignore backup/temp files
+*~
+*.swp
+*.tmp
+
+# Ignore OS junk
+.DS_Store
+Thumbs.db
